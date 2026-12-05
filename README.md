@@ -32,7 +32,7 @@ Tally-Board lets you keep several counters on one board and give each one a limi
 
 <!-- PUT IMAGE HERE: home screen -->
 <img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/f9bb6239-6a09-4588-ac07-6711018a2e1d" />
-
+<br>
 <p>
   <img src="https://github.com/user-attachments/assets/8373fbe9-c7ca-4469-ae4b-45f2e13d52ac" width="280" alt="Counters screen">
   &nbsp;&nbsp;
