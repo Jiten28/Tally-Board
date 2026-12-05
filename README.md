@@ -8,14 +8,6 @@
 ![Offline](https://img.shields.io/badge/works-offline-B5471F?style=flat-square)
 ![Export](https://img.shields.io/badge/export-JSON%20%2F%20CSV-5B4A8B?style=flat-square)
 
-<p align="center">
-  <img src="docs/img/home-mobile.png" alt="Tally-Board home screen on a phone" width="280">
-  &nbsp;&nbsp;
-  <img src="docs/img/counters-mobile.png" alt="Multiple counters with limits" width="280">
-  &nbsp;&nbsp;
-  <img src="docs/img/themes-mobile.png" alt="Colour themes" width="280">
-</p>
-
 ---
 
 ## What it is
@@ -38,28 +30,32 @@ Tally-Board lets you keep several counters on one board and give each one a limi
 
 ### Home
 
-![Home screen on a computer](<img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/b15bcecc-a378-47ee-8563-8366de28835c" />
-)
+<!-- PUT IMAGE HERE: home screen -->
+<img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/f9bb6239-6a09-4588-ac07-6711018a2e1d" />
+<p>
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/8373fbe9-c7ca-4469-ae4b-45f2e13d52ac" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/8783737e-b246-4b87-b60d-ee80fdf0438e" />
+
+</p>
 
 ### Counters and limits
 
-<p>
-  <img src="<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/830d50ec-0b70-4090-b06d-7a94e4c45777" />
-" alt="Counters on a phone" width="280">
-  &nbsp;&nbsp;
-  <img src="<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/127b7ab5-419d-4535-84a7-67708f82fff1" />
-" alt="Setting day, week, month and year limits" width="280">
-</p>
+<!-- PUT IMAGE HERE: counters list and the limit settings -->
+<img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/0d584d90-e99f-43d2-af81-d80babf61aef" />
+
 
 ### Themes
 
-![All 11 colour themes](docs/img/themes-grid.png)
+<!-- PUT IMAGE HERE: theme picker / different colour themes -->
+<img width="1897" height="870" alt="image" src="https://github.com/user-attachments/assets/123e1a2f-793b-4ade-a0f0-6341c3cb0656" />
+
 
 ### Export
 
-<p>
-  <img src="docs/img/export-mobile.png" alt="JSON and CSV export" width="280">
-</p>
+<!-- PUT IMAGE HERE: JSON / CSV export screen -->
+<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/bdeaeeff-3feb-4805-ab46-31257042a863" />
+
 
 ---
 
