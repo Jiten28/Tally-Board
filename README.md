@@ -38,14 +38,17 @@ Tally-Board lets you keep several counters on one board and give each one a limi
 
 ### Home
 
-![Home screen on a computer](docs/img/home-desktop.png)
+![Home screen on a computer](<img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/b15bcecc-a378-47ee-8563-8366de28835c" />
+)
 
 ### Counters and limits
 
 <p>
-  <img src="docs/img/counters-mobile.png" alt="Counters on a phone" width="280">
+  <img src="<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/830d50ec-0b70-4090-b06d-7a94e4c45777" />
+" alt="Counters on a phone" width="280">
   &nbsp;&nbsp;
-  <img src="docs/img/limits-mobile.png" alt="Setting day, week, month and year limits" width="280">
+  <img src="<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/127b7ab5-419d-4535-84a7-67708f82fff1" />
+" alt="Setting day, week, month and year limits" width="280">
 </p>
 
 ### Themes
