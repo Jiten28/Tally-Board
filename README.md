@@ -30,10 +30,11 @@ Tally-Board lets you keep several counters on one board and give each one a limi
 
 ### Home
 
-<!-- PUT IMAGE HERE: home screen -->
+<p align="center">
 <img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/f9bb6239-6a09-4588-ac07-6711018a2e1d" />
-<br>
-<p>
+</p>
+
+<p align="center">
   <img src="https://github.com/user-attachments/assets/8373fbe9-c7ca-4469-ae4b-45f2e13d52ac" width="280" alt="Counters screen">
   &nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/8783737e-b246-4b87-b60d-ee80fdf0438e" width="280" alt="Themes screen">
@@ -41,21 +42,21 @@ Tally-Board lets you keep several counters on one board and give each one a limi
 
 ### Counters and limits
 
-<!-- PUT IMAGE HERE: counters list and the limit settings -->
+<p align="center">
 <img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/0d584d90-e99f-43d2-af81-d80babf61aef" />
-
+</p>
 
 ### Themes
 
-<!-- PUT IMAGE HERE: theme picker / different colour themes -->
+<p align="center">
 <img width="1897" height="870" alt="image" src="https://github.com/user-attachments/assets/123e1a2f-793b-4ade-a0f0-6341c3cb0656" />
-
+</p>
 
 ### Export
 
-<!-- PUT IMAGE HERE: JSON / CSV export screen -->
+<p align="center">
 <img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/bdeaeeff-3feb-4805-ab46-31257042a863" />
-
+</p>
 
 ---
 
